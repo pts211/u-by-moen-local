@@ -24,6 +24,7 @@ pairing and adds:
 | Outside temperature | From a weather entity you choose, shown on the idle screen. |
 | Screen | A light entity: on is awake, off is asleep, brightness is the backlight. |
 | Room controls | The shower's side keys can switch up to four lights, fans or switches of your choice. |
+| Presets and outlet icons | The shower's two presets and the picture beside each outlet, read from the shower and changed in the integration's options. Needs firmware 3.5.7. |
 | Firmware | An update entity that shows the installed firmware version. See *Firmware updates* below. |
 
 No cloud service is contacted. The integration asks for no pairing
@@ -47,10 +48,24 @@ automations, dashboards or voice assistants.
 2. **Settings → Devices & services → Add integration → U by Moen
    Local.** Choose the paired shower and a weather entity.
 3. Open the integration's options to pick the lights, fans or
-   switches for the shower's Controls screen.
+   switches for the shower's Controls screen, and to set the shower's
+   presets and outlet icons.
 4. On the shower, turn on what you want shown: at the clock hold the
    bottom side key, press **Settings**, and turn on *Outdoor
    temperature* and *Room controls*. They start off.
+
+## Presets and outlet icons
+
+In the integration's options choose **Preset 1**, **Preset 2** or
+**Outlet icons**. Each form shows what the shower holds now. A preset
+has a name, a greeting, a temperature in degrees Fahrenheit, the
+outlets it opens, and the shower's own options for when the water is
+warm and for a timer. Names and greetings are up to 30 plain
+characters, without accented letters.
+
+The shower takes these changes only while it is off, and saving a
+preset does not start it. The options appear when the shower runs
+firmware 3.5.7 or later and is reachable.
 
 ## Firmware updates
 

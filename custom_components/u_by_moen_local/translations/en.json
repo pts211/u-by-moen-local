@@ -19,6 +19,15 @@
   "options": {
     "step": {
       "init": {
+        "title": "U by Moen Local",
+        "menu_options": {
+          "room": "Room controls on the shower's screen",
+          "preset_1": "Preset 1",
+          "preset_2": "Preset 2",
+          "outlets": "Outlet icons"
+        }
+      },
+      "room": {
         "title": "Room controls",
         "description": "Select one light, fan or switch per slot. Clear a slot to leave it unused. Blank labels use device names. The fourth slot is a shortcut on Controls. Leave Media player empty to use the simulated music player.",
         "data": {
@@ -32,11 +41,65 @@
           "label_4": "Slot 4 label (optional)",
           "media_player": "Media player (empty uses simulated music)"
         }
+      },
+      "preset_1": {
+        "title": "Preset 1",
+        "description": "What the shower's preset button 1 starts. These are the values the shower holds now. It takes changes only while it is off.\n\n{message}",
+        "data": {
+          "title": "Name",
+          "greeting": "Greeting",
+          "target_temperature": "Temperature",
+          "outlets": "Outlets it opens",
+          "ready_pauses_water": "Pause the water when it is warm",
+          "ready_sounds_alert": "Sound when it is warm",
+          "timer_minutes": "Timer",
+          "timer_ends_shower": "Stop the shower when the timer ends",
+          "timer_sounds_alert": "Sound when the timer ends"
+        },
+        "data_description": {
+          "title": "Up to 30 plain characters.",
+          "greeting": "Shown on the shower's screen when the preset starts. May be left empty.",
+          "timer_minutes": "0 for no timer."
+        }
+      },
+      "preset_2": {
+        "title": "Preset 2",
+        "description": "What the shower's preset button 2 starts. These are the values the shower holds now. It takes changes only while it is off.\n\n{message}",
+        "data": {
+          "title": "Name",
+          "greeting": "Greeting",
+          "target_temperature": "Temperature",
+          "outlets": "Outlets it opens",
+          "ready_pauses_water": "Pause the water when it is warm",
+          "ready_sounds_alert": "Sound when it is warm",
+          "timer_minutes": "Timer",
+          "timer_ends_shower": "Stop the shower when the timer ends",
+          "timer_sounds_alert": "Sound when the timer ends"
+        },
+        "data_description": {
+          "title": "Up to 30 plain characters.",
+          "greeting": "Shown on the shower's screen when the preset starts. May be left empty.",
+          "timer_minutes": "0 for no timer."
+        }
+      },
+      "outlets": {
+        "title": "Outlet icons",
+        "description": "The picture the shower's screen shows beside each outlet. The shower takes changes only while it is off.\n\n{message}",
+        "data": {
+          "outlet_1": "Outlet 1",
+          "outlet_2": "Outlet 2",
+          "outlet_3": "Outlet 3",
+          "outlet_4": "Outlet 4"
+        }
       }
     },
     "error": {
       "duplicate": "Assign each device only once.",
-      "invalid": "Select an existing light, fan, individual switch or media player. Shower controls and the controller power plug cannot be assigned."
+      "invalid": "Select an existing light, fan, individual switch or media player. Shower controls and the controller power plug cannot be assigned.",
+      "not_stored": "The shower did not store this."
+    },
+    "abort": {
+      "unreachable": "The shower did not answer. Check that it is on the network and paired, then try again."
     }
   },
   "services": {
