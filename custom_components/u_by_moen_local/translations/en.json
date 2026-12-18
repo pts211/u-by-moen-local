@@ -1,0 +1,54 @@
+{
+  "title": "U by Moen Local",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Outside temperature",
+        "description": "Select your paired shower and local weather entity.",
+        "data": {
+          "controller": "HomeKit Device",
+          "weather": "Weather"
+        }
+      }
+    },
+    "abort": {
+      "missing_source": "Pair the shower and add a weather entity first.",
+      "already_configured": "This shower already has a weather source."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Room controls",
+        "description": "Select one light, fan or switch per slot. Clear a slot to leave it unused. Blank labels use device names. The fourth slot is a shortcut on Controls. Leave Media player empty to use the simulated music player.",
+        "data": {
+          "slot_1": "Slot 1 (Lighting)",
+          "label_1": "Slot 1 label (optional)",
+          "slot_2": "Slot 2 (Lighting)",
+          "label_2": "Slot 2 label (optional)",
+          "slot_3": "Slot 3 (Lighting)",
+          "label_3": "Slot 3 label (optional)",
+          "slot_4": "Slot 4 (Controls shortcut)",
+          "label_4": "Slot 4 label (optional)",
+          "media_player": "Media player (empty uses simulated music)"
+        }
+      }
+    },
+    "error": {
+      "duplicate": "Assign each device only once.",
+      "invalid": "Select an existing light, fan, individual switch or media player. Shower controls and the controller power plug cannot be assigned."
+    }
+  },
+  "services": {
+    "return_to_stock": {
+      "name": "Return to Moen firmware",
+      "description": "Sends Moen's own, unmodified firmware to a paired shower controller, which installs it and restarts. Afterwards this integration cannot reach the controller.",
+      "fields": {
+        "serial": {
+          "name": "Serial number",
+          "description": "The controller's serial number, typed to confirm which shower."
+        }
+      }
+    }
+  }
+}

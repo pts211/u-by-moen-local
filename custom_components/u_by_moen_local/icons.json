@@ -1,0 +1,7 @@
+{
+  "services": {
+    "return_to_stock": {
+      "service": "mdi:backup-restore"
+    }
+  }
+}

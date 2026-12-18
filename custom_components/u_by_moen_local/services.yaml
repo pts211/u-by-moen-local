@@ -1,0 +1,15 @@
+return_to_stock:
+  name: Return to Moen firmware
+  description: >-
+    Sends Moen's own, unmodified firmware to a paired shower controller, which installs it and
+    restarts. Afterwards the controller has no local update, clock or room controls and this
+    integration cannot reach it. The Moen image file must already be in the u_by_moen_local folder of
+    the Home Assistant configuration. The shower must be off.
+  fields:
+    serial:
+      name: Serial number
+      description: The controller's serial number, typed to confirm which shower.
+      required: true
+      example: "1000001"
+      selector:
+        text:

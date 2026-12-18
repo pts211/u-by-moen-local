@@ -1,0 +1,20 @@
+{
+  "domain": "u_by_moen_local",
+  "name": "U by Moen Local",
+  "after_dependencies": [
+    "homekit_controller"
+  ],
+  "codeowners": [
+    "@pts211"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "network"
+  ],
+  "documentation": "https://github.com/pts211/u-by-moen-local",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/pts211/u-by-moen-local/issues",
+  "version": "0.7.0"
+}
