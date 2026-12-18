@@ -48,6 +48,8 @@ IMAGES = {
         "version": "3.5.4", "runs_on": ("3.5.3",), "file": "cfw-3.5.4.plain.bin"},
     "63a50853f4ad6c20d47b29f70d36d6f81f73e018d731296cc4d710b09fbafcea": {
         "version": "3.5.5", "runs_on": ("3.5.4",), "file": "cfw-3.5.5.plain.bin"},
+    "03cfb43a545c69f0b58c20928a390d805fa5d1b8161acce032990827a78b3970": {
+        "version": "3.5.6", "runs_on": ("3.5.5",), "file": "cfw-3.5.6.plain.bin"},
 }
 
 # Moen's own image, unmodified, to take a controller back to it. It is never offered as an

@@ -36,7 +36,7 @@ automations, dashboards or voice assistants.
 ## Requirements
 
 - Home Assistant 2026.12 or later. Earlier versions have not been tried.
-- A TS3304 controller on this project's firmware 3.5.5 or later,
+- A TS3304 controller on this project's firmware 3.5.6 or later,
   paired with Home Assistant as a HomeKit Device.
 
 ## Install
