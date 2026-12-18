@@ -86,8 +86,9 @@ within ten minutes.
 The action `u_by_moen_local.return_to_stock` sends Moen's unmodified
 3.3.0 firmware to a paired controller on local firmware. It needs the
 controller's serial number, typed to confirm, and the file
-`cfw-3.3.0.decrypted.bin` in the `u_by_moen_local` folder of your
-configuration. Afterwards this integration cannot reach the shower.
+[`cfw-3.3.0.decrypted.bin`](https://github.com/pts211/ha-u-by-moen-local/releases/download/moen-firmware-3.3.0/cfw-3.3.0.decrypted.bin) (SHA-256
+`c52848d41d4f27e7c3e07cb37ae116505a5443ef1cbaff61c584d9651bd43235`)
+in the `u_by_moen_local` folder of your configuration. Afterwards this integration cannot reach the shower.
 It never appears as an update.
 
 ## Known limits
