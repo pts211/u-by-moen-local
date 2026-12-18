@@ -101,3 +101,13 @@ It never appears as an update.
 
 Open an issue on this repository. Say which firmware version the
 update entity shows and which Home Assistant version you run.
+
+## Licence
+
+This project's own code, documentation and firmware patches are
+licensed under the [GNU General Public License, version 3](LICENSE)
+(`GPL-3.0-only`). Copyright the U by Moen Local contributors.
+
+The licence does not cover Moen's firmware. That is Moen's work, and
+it is offered unmodified as a separate file. "Moen" and "U by Moen"
+are trademarks of their owner.
