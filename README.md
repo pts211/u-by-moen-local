@@ -9,8 +9,7 @@ A Home Assistant integration for a U by Moen smart shower controller
 It is the everyday half of that project. It does nothing for a shower
 on Moen's own firmware.
 
-**Status: in development.** It runs on the author's shower. Nobody
-else has installed it yet.
+**Early release.** It has had little testing beyond one household.
 
 ## What it adds
 
@@ -57,11 +56,10 @@ automations, dashboards or voice assistants.
 
 The update entity reports the installed version. It offers **Install**
 only when a firmware file for a newer version is in the
-`u_by_moen_local` folder of your Home Assistant configuration. This
-project does not distribute firmware files, so today that means
-updates are not yet available to anyone but the author. Updates as
-small patches, the way the converter installs the firmware in the
-first place, are planned.
+`u_by_moen_local` folder of your Home Assistant configuration. Firmware
+files are not distributed, so updates through this integration are not
+available yet. They are planned as small patches, the way the
+converter installs the firmware in the first place.
 
 When an update is installed, the controller checks it, writes it
 beside the running version and restarts. It returns to the previous
@@ -82,7 +80,6 @@ It never appears as an update.
 - It relies on internals of Home Assistant's HomeKit Device
   integration and may need a fix after a Home Assistant release.
 - Only the four-outlet TS3304 has been run.
-- No licence has been chosen yet.
 
 ## Reporting problems
 
